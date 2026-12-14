@@ -1,0 +1,92 @@
+{
+  "format": "tab-separated values",
+  "delimiter": "\t",
+  "columns": [
+    "DATE",
+    "TIME",
+    "OPEN",
+    "HIGH",
+    "LOW",
+    "CLOSE",
+    "TICKVOL",
+    "VOL",
+    "SPREAD"
+  ],
+  "files": [
+    {
+      "name": "EURUSD.sml_M1_2024.csv",
+      "path": "EURUSD.sml_M1_2024.csv",
+      "bytes": 22306855
+    },
+    {
+      "name": "EURUSD.sml_M1_2025.csv",
+      "path": "EURUSD.sml_M1_2025.csv",
+      "bytes": 22315226
+    },
+    {
+      "name": "EURUSD.sml_M1_2026.csv",
+      "path": "EURUSD.sml_M1_2026.csv",
+      "bytes": 21374844
+    },
+    {
+      "name": "GBPUSD.sml_M1_2024.csv",
+      "path": "GBPUSD.sml_M1_2024.csv",
+      "bytes": 22568985
+    },
+    {
+      "name": "GBPUSD.sml_M1_2025.csv",
+      "path": "GBPUSD.sml_M1_2025.csv",
+      "bytes": 22499675
+    },
+    {
+      "name": "GBPUSD.sml_M1_2026.csv",
+      "path": "GBPUSD.sml_M1_2026.csv",
+      "bytes": 21710208
+    },
+    {
+      "name": "US100_M1_2024.csv",
+      "path": "US100_M1_2024.csv",
+      "bytes": 21528695
+    },
+    {
+      "name": "US100_M1_2025.csv",
+      "path": "US100_M1_2025.csv",
+      "bytes": 21483332
+    },
+    {
+      "name": "US100_M1_2026.csv",
+      "path": "US100_M1_2026.csv",
+      "bytes": 20869884
+    },
+    {
+      "name": "US30_M1_2024.csv",
+      "path": "US30_M1_2024.csv",
+      "bytes": 21385728
+    },
+    {
+      "name": "US30_M1_2025.csv",
+      "path": "US30_M1_2025.csv",
+      "bytes": 21256654
+    },
+    {
+      "name": "US30_M1_2026.csv",
+      "path": "US30_M1_2026.csv",
+      "bytes": 20793335
+    },
+    {
+      "name": "US500_M1_2024.csv",
+      "path": "US500_M1_2024.csv",
+      "bytes": 18381649
+    },
+    {
+      "name": "US500_M1_2025.csv",
+      "path": "US500_M1_2025.csv",
+      "bytes": 19094231
+    },
+    {
+      "name": "US500_M1_2026.csv",
+      "path": "US500_M1_2026.csv",
+      "bytes": 18971617
+    }
+  ]
+}

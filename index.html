@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charts data</title>
+  <style>
+    body { max-width: 56rem; margin: 3rem auto; padding: 0 1rem; font: 16px/1.5 system-ui, sans-serif; color: #18212f; }
+    h1 { margin-bottom: .25rem; }
+    .hint { color: #536174; }
+    li { margin: .4rem 0; }
+    code { background: #f0f3f7; padding: .15rem .35rem; border-radius: .25rem; }
+  </style>
+</head>
+<body>
+  <h1>Charts data</h1>
+  <p class="hint">Minute chart data files. The <code>.csv</code> files are tab-separated and can be fetched directly.</p>
+  <p>Machine-readable file list: <a href="data.json">data.json</a></p>
+  <ul id="files"><li>Loading file list…</li></ul>
+  <script>
+    fetch('./data.json').then(r => {
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      return r.json();
+    }).then(data => {
+      const list = document.querySelector('#files');
+      list.replaceChildren(...data.files.map(file => {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = file.path;
+        link.textContent = file.name;
+        item.append(link, ` (${(file.bytes / 1048576).toFixed(1)} MB)`);
+        return item;
+      }));
+    }).catch(() => {
+      document.querySelector('#files').innerHTML = '<li>Could not load data.json.</li>';
+    });
+  </script>
+</body>
+</html>
